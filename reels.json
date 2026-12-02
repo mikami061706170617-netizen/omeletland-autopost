@@ -101,7 +101,11 @@
     "R102",
     "R103",
     "R104",
-    "R105"
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109"
   ],
   "posts": {
     "R1": {
@@ -720,6 +724,30 @@
       "title": "A sunny day in Tbilisi",
       "video": "reels/R105_sunny_tbilisi.mp4",
       "caption": "A sunny day in Tbilisi ☀️\nGreen squares, blue skies and red roofs — then come to Saburtalo for omurice at Omurice Land Tbilisi.\n\nმზიანი დღე თბილისში ☀️\nСолнечный день в Тбилиси ☀️\n\n💬 Where is your favourite sunny spot in Tbilisi? 👇\n\n📍 Japan Food Hub, 1 Davit Gamrekeli St (corner of Bakhtrioni), Saburtalo\n🚇 6 min from Technical University metro · 🕚 Daily 13:00–23:00\n\n#tbilisi #tbilisifood #tbilisirestaurants #saburtalo #japanesefood #japanfoodhub #visitgeorgia #тбилиси #грузия #თბილისი #tbilisistreets #visittbilisi #omurice"
+    },
+    "R106": {
+      "id": "R106",
+      "title": "Dinner at the Hub",
+      "video": "reels/R106_hub_comfort_food.mp4",
+      "caption": "Dinner at the Hub 🍣\nA board of sushi rolls, a hearty rice bowl and a hot cup of soup — everything made to order at Omurice Land Tbilisi.\n\nვახშამი ჩვენთან 🍣\nУжин у нас 🍣\n\n💬 Sushi, rice bowl or soup — what are you starting with? 👇\n\n📍 Japan Food Hub, 1 Davit Gamrekeli St (corner of Bakhtrioni), Saburtalo\n🚇 6 min from Technical University metro · 🕚 Daily 13:00–23:00\n\n#tbilisi #tbilisifood #tbilisirestaurants #saburtalo #japanesefood #japanfoodhub #visitgeorgia #тбилиси #грузия #თბილისი #sushirolls #comfortfood #omurice"
+    },
+    "R107": {
+      "id": "R107",
+      "title": "Find our door",
+      "video": "reels/R107_find_our_door.mp4",
+      "caption": "Find our door 🏮\nLook for the paper lantern and the menu in the window — Omurice Land Tbilisi is inside Japan Food Hub, on the corner of Gamrekeli and Bakhtrioni.\n\nმოგვძებნეთ 🏮\nНайдите нас 🏮\n\n💬 Have you walked past us yet? 👇\n\n📍 Japan Food Hub, 1 Davit Gamrekeli St (corner of Bakhtrioni), Saburtalo\n🚇 6 min from Technical University metro · 🕚 Daily 13:00–23:00\n\n#tbilisi #tbilisifood #tbilisirestaurants #saburtalo #japanesefood #japanfoodhub #visitgeorgia #тбилиси #грузия #თბილისი #tbilisistreets #findus #omurice"
+    },
+    "R108": {
+      "id": "R108",
+      "title": "Big views, slow days",
+      "video": "reels/R108_terrace_and_lake.mp4",
+      "caption": "Big views, slow days ☁️\nA terrace above the city, clouds over the water — then come down to Saburtalo for omurice at Omurice Land Tbilisi.\n\nდიდი ხედები, მშვიდი დღეები ☁️\nБольшие виды, спокойные дни ☁️\n\n💬 Terrace or lakeside — where do you slow down in Tbilisi? 👇\n\n📍 Japan Food Hub, 1 Davit Gamrekeli St (corner of Bakhtrioni), Saburtalo\n🚇 6 min from Technical University metro · 🕚 Daily 13:00–23:00\n\n#tbilisi #tbilisifood #tbilisirestaurants #saburtalo #japanesefood #japanfoodhub #visitgeorgia #тбилиси #грузия #თბილისი #tbilisiview #visittbilisi #omurice"
+    },
+    "R109": {
+      "id": "R109",
+      "title": "Tbilisi after dark",
+      "video": "reels/R109_tbilisi_nights_out.mp4",
+      "caption": "Tbilisi after dark 🌙\nCity lights from a balcony, a busy night market — and dinner at Omurice Land Tbilisi until 23:00.\n\nთბილისი ღამით 🌙\nНочной Тбилиси 🌙\n\n💬 What's your favourite Tbilisi night out? 👇\n\n📍 Japan Food Hub, 1 Davit Gamrekeli St (corner of Bakhtrioni), Saburtalo\n🚇 6 min from Technical University metro · 🕚 Daily 13:00–23:00\n\n#tbilisi #tbilisifood #tbilisirestaurants #saburtalo #japanesefood #japanfoodhub #visitgeorgia #тбилиси #грузия #თბილისი #tbilisinights #tbilisilife #omurice"
     }
   }
 }

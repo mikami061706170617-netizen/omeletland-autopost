@@ -77,8 +77,34 @@ REEL_TITLES = ["とろっと半熟…パカーンの瞬間がたまらない #sh
                "この半熟、ずるい。ナイフ一本でとろ〜り #shorts",
                "海外で毎日焼いてます。半熟オムライスの開く瞬間 #shorts",
                "音まで美味しい…ジュワッと半熟オムライス #shorts"]
+REEL_ARCHIVE_TITLE = "日本時代の厨房から｜オムライスマンのアーカイブ #shorts"
+REEL_OTHER_TITLES = ["ジョージア・トビリシで日本食の店をやってます #shorts",
+                     "トビリシの日本人オムライス屋の日常 #shorts",
+                     "海外で日本の味を出す毎日｜ジョージア・トビリシ #shorts"]
 REEL_TAGS = ["オムライス", "半熟オムライス", "パカーン", "ジョージア", "トビリシ", "海外生活",
              "海外飲食店", "日本人", "料理", "ASMR", "omurice", "tbilisi", "georgia", "shorts"]
+
+
+def reel_title_hook(p, n):
+    """リールの中身に合ったタイトルと冒頭の一文。オムライスでない動画に「半熟オムライス」と付けない。
+    日本時代の映像（archive）はそう分かるように書く（CLAUDE.md の決まり）。"""
+    name = (p.get("title") or "").lower()
+    archive = "archive" in name or "archive" in (p.get("video") or "").lower()
+    if p.get("yt_title"):   # 寿司などは reels.json の yt_title
+        title = p["yt_title"]
+    elif archive:
+        title = REEL_ARCHIVE_TITLE
+    elif "omurice" in name or "omelet" in name:
+        title = REEL_TITLES[n % len(REEL_TITLES)]
+    else:
+        title = REEL_OTHER_TITLES[n % len(REEL_OTHER_TITLES)]
+    if archive:
+        hook = "Chef Kyohei's kitchen (Japan, archive)｜日本で店をやっていた頃の厨房の映像です。"
+    elif "omurice" in name or "omelet" in name:
+        hook = "ナイフを入れた瞬間、とろ〜り。何度見ても気持ちいい半熟オムライス。"
+    else:
+        hook = "トビリシで日本食の店をやっている毎日を、ちょっとだけお見せします。"
+    return title, hook
 
 
 def reel_short(queue, state):
@@ -95,9 +121,9 @@ def reel_short(queue, state):
         p = reels["posts"].get(rid)
         if not p or rid in linked or rid in done or p.get("no_youtube"):
             continue
+        title, hook = reel_title_hook(p, len(done))
         return {"id": rid, "kind": "short", "video": p["video"],
-                "title": p.get("yt_title") or REEL_TITLES[len(done) % len(REEL_TITLES)],   # 寿司などは reels.json の yt_title
-                "description": REEL_DESC.format(hook="ナイフを入れた瞬間、とろ〜り。何度見ても気持ちいい半熟オムライス。"),
+                "title": title, "description": REEL_DESC.format(hook=hook),
                 "tags": REEL_TAGS}
     return None
 

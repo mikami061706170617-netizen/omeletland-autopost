@@ -34,9 +34,8 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
-          # 場所タグ: 店の Facebook ページ（住所 1 Davit Gamrekeli St＝Japan Food Hub が入っている）を使う
+          # 場所タグは付けない（2026-12-22: Japan Food Hub から退店。店のページの住所が前の店のままなので）
           MAX_PER_DAY: "2"
-          IG_LOCATION_ID: ${{ secrets.IG_LOCATION_ID || secrets.FB_PAGE_ID }}
           DRY_RUN: ${{ inputs.dry_run || contains(github.event.head_commit.message, 'dry_run') }}
           SLOTS: "12:37,19:37"     # この時刻の枠（トビリシ）。遅れた予備が次の枠を先取りしない
           EVENT: ${{ github.event_name }}

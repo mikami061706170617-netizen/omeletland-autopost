@@ -1,5 +1,5 @@
 {
-  "note": "オムライスバカチャンネル（YouTube）に出す「仕事の動画」の置き場所。2026-12-22 本人が「オムライスバカに足す」と決定。インスタの店のアカウントには出さない（reels.json・youtube.json には入れない）。題名と説明は英語が先・日本語が後（2026-12-22 本人「英語は必須」）。出した記録は、毎日ショートを出す定期作業の投稿ログに書く。",
+  "note": "オムライスバカチャンネル（YouTube）に出す「仕事の動画」の置き場所。2026-12-22 本人が「オムライスバカに足す」と決定。インスタの店のアカウントには出さない（reels.json・youtube.json には入れない）。題名と説明は英語が先・日本語が後（2026-12-22 本人「英語は必須」）。出した記録は、毎日ショートを出す定期作業の投稿ログに書く。 結婚式のインスタ（@georgia.weddings.tbilisi）に出してよい動画には \"instagram\" の欄にインスタ用の説明文（英語）を入れる。この欄が無い動画は結婚式のインスタに出さない（飲食・学校・会社設立などを結婚式のアカウントに出さない決まり）。",
   "order": [
     "B1",
     "B3",
@@ -25,7 +25,8 @@
         "海外挙式",
         "結婚式",
         "shorts"
-      ]
+      ],
+      "instagram": "Georgia wedding for 2027 🇬🇪\nPalace or vineyard, up to 30 guests from USD 15,000 (+USD 200 per extra guest; rooms, flights and VAT not included).\nDM us your month and guest count.\n\n#georgiawedding #destinationwedding2027 #tbilisiwedding #weddinginGeorgia #indianwedding"
     },
     "B2": {
       "id": "B2",
@@ -44,7 +45,8 @@
         "海外挙式",
         "結婚式",
         "shorts"
-      ]
+      ],
+      "instagram": "Japan wedding for 2027 🇯🇵\nKimono or white dress, small or large. All-inclusive from about USD 550 per guest (flights not included).\nDM us your month and guest count.\n\nPhotos: Best Anniversary\n\n#japanwedding #destinationwedding2027 #kimonowedding #weddinginjapan #indianwedding"
     },
     "B3": {
       "id": "B3",

@@ -102,8 +102,14 @@
     "R103",
     "R104",
     "R105",
+    "R110",
+    "R111",
     "R109",
-    "R108"
+    "R112",
+    "R113",
+    "R108",
+    "R114",
+    "R115"
   ],
   "posts": {
     "R1": {
@@ -734,6 +740,42 @@
       "title": "Tbilisi after dark",
       "video": "reels/R109_tbilisi_nights_out_wolt.mp4",
       "caption": "Tbilisi after dark 🌙\nCity lights from a balcony, a busy night market — and Japanese comfort food delivered to your door. Order Omurice Land on Wolt.\n\nთბილისი ღამით 🌙\nНочной Тбилиси 🌙\n\n💬 What's your favourite Tbilisi night out? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #omurice #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #tbilisinights #tbilisilife"
+    },
+    "R110": {
+      "id": "R110",
+      "title": "Roast beef sushi — to your door",
+      "video": "reels/R110_beef_sushi_wolt.mp4",
+      "caption": "Roast beef sushi, built one piece at a time. 🥩🍣\nSliced roast beef on sushi rice, finished by hand. It comes to your door: order Omurice Land on Wolt.\n\nროსტბიფის სუში 🥩🍣\nСуши с ростбифом 🥩🍣\n\n💬 Would you try beef on sushi rice? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #japanesefoodtbilisi #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #roastbeef #beefsushi #sushitbilisi #суши"
+    },
+    "R111": {
+      "id": "R111",
+      "title": "Ketchup omurice — to your door",
+      "video": "reels/R111_ketchup_omurice_wolt.mp4",
+      "caption": "Egg on. Rice in. Slide. 🍳\nKetchup omurice — soft omelette over ketchup rice, every plate made one by one. Now delivered in Tbilisi: order Omurice Land on Wolt.\n\nკვერცხი, ბრინჯი, თეფში 🍳 ყოველი თეფში ცალ-ცალკე.\nЯйцо, рис, на тарелку 🍳 Каждую тарелку — по одной.\n\n💬 Ketchup on top — lots or a little? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #japanesefoodtbilisi #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #omurice #omuraisu #омурайсу #ომურაისი #eggs"
+    },
+    "R112": {
+      "id": "R112",
+      "title": "Spaghetti Napolitan — to your door",
+      "video": "reels/R112_napolitan_wolt.mp4",
+      "caption": "Spaghetti Napolitan. 🍝\nJapan's diner-style spaghetti — tossed in a hot pan with a ketchup-based sauce. Now delivered in Tbilisi: order Omurice Land on Wolt.\n\nსპაგეტი ნაპოლიტანი — იაპონური კლასიკა 🍝\nСпагетти Наполитан — японская классика 🍝\n\n💬 Have you tried Japanese-style pasta? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #japanesefoodtbilisi #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #napolitan #spaghetti #japanesepasta #yoshoku"
+    },
+    "R113": {
+      "id": "R113",
+      "title": "Archive (Japan) — roast beef omurice, now on Wolt",
+      "video": "reels/R113_roast_beef_omurice_wolt.mp4",
+      "caption": "Soft egg, roast beef, tomato sauce. 🍳🥩\nFilmed in Chef Kyohei's kitchen (Japan, archive). In Tbilisi, roast beef omurice is on our Wolt menu (the plate looks a little different).\n\nრბილი კვერცხი და როსტბიფი 🍳 შეფ კიოჰეის სამზარეულო (იაპონია, არქივი).\nНежное яйцо и ростбиф 🍳 Кухня шефа Кёхэя (Япония, архив).\n\n💬 Roast beef on omurice — yes or no? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #japanesefoodtbilisi #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #omurice #omuraisu #roastbeef #chefkyohei #омурайсу #ომურაისი"
+    },
+    "R114": {
+      "id": "R114",
+      "title": "Archive (Japan) — soft omurice, now on Wolt",
+      "video": "reels/R114_soft_omurice_wolt.mp4",
+      "caption": "Soft egg, opened with chopsticks. 🥢🍳\nKetchup rice, a soft folded omelette, then a little push — and it spreads over the rice. Chef Kyohei's kitchen (Japan, archive). In Tbilisi, order our omurice on Wolt.\n\nრბილი კვერცხი, ჩხირებით გახსნილი 🥢 შეფ კიოჰეის სამზარეულო (იაპონია, არქივი).\nМягкий омлет, раскрытый палочками 🥢 Кухня шефа Кёхэя (Япония, архив).\n\n💬 Chopsticks or knife — how would you open it? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #japanesefoodtbilisi #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #omurice #omuraisu #softomelette #chefkyohei #омурайсу #ომურაისი"
+    },
+    "R115": {
+      "id": "R115",
+      "title": "Roast beef sushi board — to your door",
+      "video": "reels/R115_roast_beef_sushi_board_wolt.mp4",
+      "caption": "Roast beef, sushi style 🥩🍣\nBeef nigiri and beef rolls, straight off the board — and straight to your door. Order Omurice Land on Wolt.\n\nროსტბიფის სუში 🥩🍣\nСуши с ростбифом 🥩🍣\n\n💬 Nigiri or roll? 👇\n\n🛵 Delivery in Tbilisi: search \"Omurice Land\" on Wolt\nშეუკვეთეთ Wolt-ზე · Закажите в Wolt\n\n#tbilisi #tbilisifood #japanesefood #japanesefoodtbilisi #wolt #woltgeorgia #fooddelivery #visitgeorgia #тбилиси #грузия #თბილისი #roastbeef #beefsushi #sushitbilisi #суши"
     }
   }
 }

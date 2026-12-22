@@ -2,6 +2,8 @@
   "note": "オムライスバカチャンネル（YouTube）に出す「仕事の動画」の置き場所。2026-12-22 本人が「オムライスバカに足す」と決定。インスタの店のアカウントには出さない（reels.json・youtube.json には入れない）。題名と説明は英語が先・日本語が後（2026-12-22 本人「英語は必須」）。出した記録は、毎日ショートを出す定期作業の投稿ログに書く。",
   "order": [
     "B1",
+    "B3",
+    "B4",
     "B2"
   ],
   "posts": {
@@ -41,6 +43,46 @@
         "日本",
         "海外挙式",
         "結婚式",
+        "shorts"
+      ]
+    },
+    "B3": {
+      "id": "B3",
+      "kind": "short",
+      "field": "学校の入学",
+      "video": "business/B3_study_medicine_tbilisi.mp4",
+      "title": "Study medicine in Tbilisi, Georgia: 6 years, USD 7,000 a year | ジョージアで医学部留学 #shorts",
+      "description": "New Vision University in Tbilisi, Georgia (founded in 2013):\n- Medical Doctor program: 6 years, taught in English\n- Dental Medicine program: 5 years\n- Tuition: USD 7,000 a year for both (2026 brochure)\n- 3,000+ students from more than 90 countries\nI'm a Japanese resident of Tbilisi. I can walk you through the admission steps and help you find a flat near the campus.\nWhatsApp +995 555 32 05 29\nhttps://tbilisi.omeletrice.com/en.html\nFigures are from the university's 2026 brochure and can change. Please check with the university before you apply.\n\n【日本語】\nジョージアの首都トビリシにある New Vision 大学（2013年設立）。医学部は6年、歯学部は5年、授業は英語、学費はどちらも年7,000ドル（2026年のパンフレット）。90か国以上から3,000人以上が学んでいます。\nトビリシに住む日本人が、出願の流れと住まい探しをお手伝いします。\n※日本の医師国家試験を受けるには、厚生労働省の受験資格認定が必要です。数字は変わることがあります。出願の前に大学へご確認ください。\nLINE：https://line.me/R/ti/p/@aloha0154659894\n\n#StudyMedicine #StudyAbroad #Tbilisi #Georgia #MedicalSchool #海外医学部 #ジョージア留学 #shorts",
+      "tags": [
+        "study medicine abroad",
+        "medical school in Georgia",
+        "Tbilisi",
+        "New Vision University",
+        "study abroad",
+        "MD program",
+        "海外医学部",
+        "ジョージア留学",
+        "医学部留学",
+        "shorts"
+      ]
+    },
+    "B4": {
+      "id": "B4",
+      "kind": "short",
+      "field": "法人設立",
+      "video": "business/B4_company_setup_georgia.mp4",
+      "title": "Open a company in Georgia: LLC registered the next business day | ジョージアで会社設立 #shorts",
+      "description": "Georgia (the country) is one of the fastest places to start a company.\n- LLC registration is done the business day after you apply\n- Company setup + business bank account: from USD 800 with you in Tbilisi, or from USD 1,290 fully remote (by power of attorney)\n- The bank decides whether to open the account. We cannot promise the result.\nI'm a Japanese founder who set up my own LLC and business bank account in Tbilisi in 2026. The first 30-minute consultation is free.\nWhatsApp +995 555 32 05 29\nhttps://tbilisi.omeletrice.com/en.html\nAs of December 2026. Fees and rules can change.\n\n【日本語】\nジョージアは会社づくりが早い国です。LLCの登記は申請の翌営業日に終わります。会社設立＋法人口座は、トビリシで現地同行なら120,000円から、日本から郵送で進めるリモート代行は200,000円から。口座が開けるかどうかは銀行が決めます。\n2026年にトビリシで自分の会社と法人口座を作った日本人がお手伝いします。初回30分の相談は無料です。\nLINE：https://line.me/R/ti/p/@aloha0154659894\nhttps://tbilisi.omeletrice.com/company-setup.html\n※2026年12月時点。料金や制度は変わることがあります。\n\n#CompanySetup #GeorgiaCompany #Tbilisi #Georgia #DigitalNomad #ジョージア移住 #海外起業 #shorts",
+      "tags": [
+        "company in Georgia",
+        "LLC Georgia",
+        "Tbilisi",
+        "company setup",
+        "digital nomad",
+        "business bank account",
+        "ジョージア移住",
+        "海外起業",
+        "会社設立",
         "shorts"
       ]
     }

@@ -1,0 +1,48 @@
+{
+  "note": "オムライスバカチャンネル（YouTube）に出す「仕事の動画」の置き場所。2026-12-22 本人が「オムライスバカに足す」と決定。インスタの店のアカウントには出さない（reels.json・youtube.json には入れない）。題名と説明は英語が先・日本語が後（2026-12-22 本人「英語は必須」）。出した記録は、毎日ショートを出す定期作業の投稿ログに書く。",
+  "order": [
+    "B1",
+    "B2"
+  ],
+  "posts": {
+    "B1": {
+      "id": "B1",
+      "kind": "short",
+      "field": "ブライダル",
+      "video": "business/B1_wedding_georgia_2027.mp4",
+      "title": "Georgia wedding 2027: palace or vineyard, up to 30 guests | ジョージアで結婚式 #shorts",
+      "description": "Georgia wedding for 2027 🇬🇪 (the country in the Caucasus)\nPalace or vineyard, up to 30 guests from USD 15,000 (+USD 200 per extra guest).\nA Japanese planner based in Tbilisi helps you from choosing the venue to the wedding day.\nMessage us your month & guest count:\nWhatsApp +81 90 8708 0598\nInstagram https://www.instagram.com/georgia.weddings.tbilisi/\nhttps://tbilisi.omeletrice.com/marry-in-tbilisi.html\n\n【日本語】\n2027年のジョージア（コーカサスの国）の結婚式。宮殿かワイナリーで、30人まで USD15,000 から（追加は1人 USD200）。\nトビリシに住む日本人が、会場選びから当日までお手伝いします。ご希望の月と人数を添えてご連絡ください。\nLINE：https://line.me/R/ti/p/@aloha0154659894\n\n#GeorgiaWedding #DestinationWedding #Tbilisi #WeddingPlanner #ジョージア #海外挙式 #shorts",
+      "tags": [
+        "Georgia wedding",
+        "destination wedding",
+        "Tbilisi",
+        "wedding planner",
+        "vineyard wedding",
+        "palace wedding",
+        "ジョージア",
+        "海外挙式",
+        "結婚式",
+        "shorts"
+      ]
+    },
+    "B2": {
+      "id": "B2",
+      "kind": "short",
+      "field": "ブライダル",
+      "video": "business/B2_wedding_japan_2027.mp4",
+      "title": "Japan wedding 2027: kimono or white dress, from about USD 550 per guest | 日本で結婚式 #shorts",
+      "description": "Japan wedding for 2027 🇯🇵\nKimono or white dress, small or large. All-inclusive from about USD 550 per guest (flights not included).\nMessage us your month & guest count:\nWhatsApp +81 90 8708 0598\nInstagram https://www.instagram.com/georgia.weddings.tbilisi/\nhttps://tbilisi.omeletrice.com/marry-in-tbilisi.html\n\nPhotos: Best Anniversary\n\n【日本語】\n2027年の日本の結婚式。着物でもドレスでも、少人数でも大人数でも。全部込みで1人約USD550から（航空券別）。海外から日本で式を挙げたい方へ。ご希望の月と人数を添えてご連絡ください。\nLINE：https://line.me/R/ti/p/@aloha0154659894\n\n#JapanWedding #DestinationWedding #KimonoWedding #Japan #海外挙式 #結婚式 #shorts",
+      "tags": [
+        "Japan wedding",
+        "destination wedding",
+        "kimono wedding",
+        "wedding in Japan",
+        "Okinawa wedding",
+        "日本",
+        "海外挙式",
+        "結婚式",
+        "shorts"
+      ]
+    }
+  }
+}

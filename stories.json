@@ -1,0 +1,16 @@
+{
+  "posts": {
+    "S1": {
+      "id": "S1",
+      "title": "80-year-old house, about $90,000",
+      "video": "stories/S1_house_80yr_onion_capers.mp4",
+      "music": "Onion Capers (Kevin MacLeod, CC BY 4.0) — 表示は動画の最後の画面に入れてある"
+    },
+    "S5": {
+      "id": "S5",
+      "title": "Lake Kawaguchi and Mt. Fuji",
+      "video": "stories/S5_fuji_rainbows.mp4",
+      "music": "Rainbows (Kevin MacLeod, CC BY 4.0) — 表示は動画の最後の画面に入れてある"
+    }
+  }
+}

@@ -230,7 +230,12 @@ def main():
     reels = load_json("reels.json")
     state = load_json("state.json", {"history": []})
 
-    pid, stop = pick(reels, state)
+    forced = os.environ.get("REEL_ID", "").strip()
+    if forced:
+        done = {h["id"] for h in state.get("reels_history", [])}
+        pid, stop = (forced, None) if forced in reels["posts"] and forced not in done else (None, "指定のリールが無いか、もう出しています")
+    else:
+        pid, stop = pick(reels, state)
     if stop:
         print("停止: %s" % stop)
         return 0
@@ -283,6 +288,8 @@ def main():
 
     fb_id = fb_link = ""
     try:
+        if os.environ.get("NO_FB"):
+            raise RuntimeError("NO_FB 指定のため出しません")
         fb_id, fb_link = publish_facebook(page_id, token, urls[0], post["caption"])
         print("Facebook に投稿しました: %s" % (fb_link or fb_id))
     except Exception as e:

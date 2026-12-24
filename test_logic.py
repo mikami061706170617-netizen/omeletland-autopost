@@ -248,8 +248,11 @@ finally:
 
 import re as _re
 _jp = _re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
+# 日本語入りの文を本人が見てOKした投稿だけの例外（R126: 2026-12-24）。ほかの投稿は今までどおり日本語を入れない
+_JP_OK = {"R126"}
 _bad = [k for f in ("reels.json", "queue.json")
-        for k, p in json.load(open(os.path.join(ROOT, f), encoding="utf-8"))["posts"].items() if _jp.search(p["caption"])]
+        for k, p in json.load(open(os.path.join(ROOT, f), encoding="utf-8"))["posts"].items()
+        if _jp.search(p["caption"]) and k not in _JP_OK]
 _notag = [k for f in ("reels.json", "queue.json")
           for k, p in json.load(open(os.path.join(ROOT, f), encoding="utf-8"))["posts"].items() if "#" not in p["caption"]]
 check("どのキャプションにもハッシュタグがある", not _notag, ",".join(_notag))

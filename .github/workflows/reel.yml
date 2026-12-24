@@ -17,6 +17,10 @@ on:
         description: "投稿せずに中身だけ表示する"
         type: boolean
         default: false
+      reel_id:
+        description: "このリールだけを出す: reels.json の番号（例 H1）。Instagramのリールのみ（ストーリーズ・Facebookなし）"
+        type: string
+        default: ""
       story_id:
         description: "ストーリーズだけを出すとき: stories.json の番号（例 S1）。空ならいつものリール"
         type: string
@@ -44,6 +48,9 @@ jobs:
           SLOTS: "12:37,19:37"     # この時刻の枠（トビリシ）。遅れた予備が次の枠を先取りしない
           EVENT: ${{ github.event_name }}
           STORY_ID: ${{ inputs.story_id }}
+          REEL_ID: ${{ inputs.reel_id }}
+          POST_STORY: ${{ inputs.reel_id == '' && 'true' || 'false' }}
+          NO_FB: ${{ inputs.reel_id != '' && '1' || '' }}
         run: python3 post_reel.py
 
       - name: record

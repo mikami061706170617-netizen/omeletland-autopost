@@ -179,8 +179,54 @@ def publish_facebook(page_id, token, url, caption):
     return vid, ("https://www.facebook.com/%s/videos/%s" % (page_id, vid) if vid else "")
 
 
+def run_story(story_id, dry):
+    """ストーリーズだけを1本出す（手動実行用。リールの枠・順番・reels_history は使わない）。
+    stories.json の posts にある動画を STORY_ID で指定する。同じ動画は二度出さない。"""
+    stories = load_json("stories.json")
+    state = load_json("state.json", {"history": []})
+    post = stories["posts"].get(story_id)
+    if not post:
+        print("stories.json に %s がありません" % story_id, file=sys.stderr)
+        return 1
+    if any(h.get("id") == story_id for h in state.get("stories_history", [])):
+        print("停止: %s はもうストーリーズに出しています" % story_id)
+        return 0
+    urls = video_urls(post)
+    print("ストーリーズ: %s — %s" % (story_id, post["title"]))
+    print("動画URL : %s" % urls[0])
+    if dry:
+        print("\n--- DRY RUN: 実際には投稿していません ---")
+        return 0
+    ig_user = os.environ.get("IG_USER_ID")
+    token = os.environ.get("PAGE_TOKEN")
+    if not ig_user or not token:
+        print("Secrets が足りません: IG_USER_ID / PAGE_TOKEN", file=sys.stderr)
+        return 1
+    media_id = ""
+    last_err = None
+    for url in urls:
+        try:
+            media_id, _ = publish_instagram(ig_user, token, url, "", "STORIES")
+            print("ストーリーズに投稿しました: %s" % media_id)
+            break
+        except Exception as e:
+            last_err = e
+            print("この動画URLでは失敗しました（次を試します）: %s" % e, file=sys.stderr)
+    else:
+        raise RuntimeError("ストーリーズへの投稿に失敗しました: %s" % last_err)
+    state.setdefault("stories_history", []).append({
+        "id": story_id, "date": today_str(),
+        "at": datetime.now(TBILISI).isoformat(timespec="minutes"), "story": media_id})
+    save_state(state)
+    print("state.json に記録しました")
+    return 0
+
+
 def main():
     dry = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
+    story_id = os.environ.get("STORY_ID", "").strip()
+    if story_id:
+        return run_story(story_id, dry)
     reels = load_json("reels.json")
     state = load_json("state.json", {"history": []})
 
